@@ -1,4 +1,4 @@
-﻿name: Count Lines of Code
+name: Count Lines of Code
 
 on:
   pull_request:
@@ -16,7 +16,7 @@ jobs:
     steps:
       -
         name: Checkout Code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       -
         name: Count Lines of Code
         uses: djdefi/cloc-action@6

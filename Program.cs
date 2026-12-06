@@ -3,10 +3,9 @@ using System.Runtime.InteropServices;
 
 Console.WriteLine("Starting PacketLossChecker...");
 
-if (!int.TryParse(EnvironmentHelper.GetVariable("INTERVAL"), out int interval) || interval <= 0)
-    throw new Exception("INTERVAL must be a positive number of milliseconds.");
-
-string[] addresses = EnvironmentHelper.GetVariable("ADDRESSES").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+AppOptions options = AppOptions.Parse(args);
+int interval = options.Interval;
+string[] addresses = options.Addresses;
 
 using var cts = new CancellationTokenSource();
 

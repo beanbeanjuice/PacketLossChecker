@@ -1,4 +1,4 @@
-﻿name: Check PR Settings
+name: Check PR Settings
 
 on:
   pull_request:

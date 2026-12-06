@@ -1,4 +1,4 @@
-﻿name: Master Branch Push
+name: Master Branch Push
 
 on:
   push:

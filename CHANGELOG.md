@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/beanbeanjuice/PacketLossChecker/compare/v1.1.0...v1.2.0) (2026-12-06)
+
+
+### Features
+
+* [GH-0013] Update Dependabot ([#14](https://github.com/beanbeanjuice/PacketLossChecker/issues/14)) ([0aad529](https://github.com/beanbeanjuice/PacketLossChecker/commit/0aad5299696b54742e96f35842c86b6c0bd8a297))
+
 ## [1.1.0](https://github.com/beanbeanjuice/PacketLossChecker/compare/v1.0.0...v1.1.0) (2026-12-06)
 
 

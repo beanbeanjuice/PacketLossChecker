@@ -1,5 +1,5 @@
 ﻿services:
-  packetloss:
+  packet-loss-checker:
     image: beanbeanjuice/packet-loss-checker
     network_mode: host
     environment:

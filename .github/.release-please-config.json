@@ -1,0 +1,10 @@
+﻿{
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "extra-files": [
+        { "type": "xml", "path": "PacketLossChecker.csproj", "xpath": "//Project/PropertyGroup/Version" }
+      ]
+    }
+  }
+}

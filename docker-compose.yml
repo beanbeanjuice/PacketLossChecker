@@ -1,0 +1,11 @@
+﻿services:
+  packetloss:
+    image: beanbeanjuice/packet-loss-checker
+    network_mode: host
+    environment:
+      INTERVAL: 1000 # Interval in MS
+      ADDRESSES: 192.168.82.1,192.168.0.1,8.8.8.8,1.1.1.1,100.64.128.1 # Addresses to ping, CSV
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    

@@ -1,4 +1,4 @@
-﻿name: Test PR
+name: Test PR
 
 on: [ pull_request ]
 
@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 11.0.x
       - run: dotnet restore PacketLossChecker.csproj

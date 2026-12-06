@@ -39,3 +39,31 @@ jobs:
           provenance: true
           sbom: true
           
+  windows-release:
+    name: Windows Release Executable
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      -
+        name: Checkout Repository
+        uses: actions/checkout@v7
+      -
+        name: Set up .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.0.x
+      -
+        name: Publish Windows single-file executable
+        run: dotnet publish PacketLossChecker.csproj -c Release -r win-x64 -o publish
+      -
+        name: Rename artifact to include tag
+        run: mv publish/PacketLossChecker.exe "publish/PacketLossChecker-${{ github.event.release.tag_name }}-win-x64.exe"
+      -
+        name: Upload artifact to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          gh release upload "${{ github.event.release.tag_name }}"
+          "publish/PacketLossChecker-${{ github.event.release.tag_name }}-win-x64.exe"
+          --clobber --repo "${{ github.repository }}"

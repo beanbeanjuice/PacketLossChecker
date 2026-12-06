@@ -5,15 +5,15 @@
         <TargetFramework>net11.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <Version>0.0.0</Version>
+        <Version>1.0.0</Version>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="DotNetEnv" Version="3.2.0" />
+      <PackageReference Include="DotNetEnv" Version="3.2.0"/>
     </ItemGroup>
 
     <ItemGroup>
-        <None Include=".env" CopyToOutputDirectory="PreserveNewest" Condition="Exists('.env')" />
+        <None Include=".env" CopyToOutputDirectory="PreserveNewest" Condition="Exists('.env')"/>
     </ItemGroup>
 
 </Project>

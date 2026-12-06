@@ -29,7 +29,7 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
       -
         name: Checkout Repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       -
         name: Read version from csproj
         run: echo "TAG=$(grep -oPm1 '(?<=<Version>)[^<]+' PacketLossChecker.csproj)" >> "$GITHUB_ENV"

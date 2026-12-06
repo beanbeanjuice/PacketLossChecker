@@ -1,4 +1,4 @@
-﻿name: Add Labels to PR
+name: Add Labels to PR
 
 on:
   pull_request:
